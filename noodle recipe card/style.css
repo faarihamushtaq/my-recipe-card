@@ -1,0 +1,122 @@
+body{
+    /* background-image: linear-gradient(to right , rgb(67, 55, 33) , rgb(210, 159, 65) , rgb(221, 153, 28) , rgb(224, 162, 46) , rgb(151, 16, 16)
+    ); */
+    background: linear-gradient(
+        135deg,
+        lightgrey,
+        rgb(220, 187, 187)
+    
+    );
+    height: 1050px;
+    background-repeat: no-repeat;
+}
+.container {
+    width: 550px;
+    height: 900px;
+    background-color: white;
+    box-shadow: 0px 10px 5px grey;
+    margin: 50px auto;
+}
+
+h1 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+    margin-top: -900px;
+}
+.img {
+    background-image: url("beef noodle.jfif");
+    width: 550px;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img:hover{
+    background-image: url("stew.webp");
+    width: 550px;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.heading2 {
+    color: maroon;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    margin: 20px;
+}
+hr {
+    border: none;
+    border-top: 2px solid maroon;
+    margin: 10px 20px;
+}
+.icons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+    gap: 0px;
+    width: 500px;
+}
+
+.icon1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.imgicon {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 5px;
+}
+
+.num {
+    font-size: 20px;
+    font-weight: bold;
+    color: maroon;
+}
+
+.items {
+    font-size: 14px;
+    color: grey;
+}
+button{
+    background-color: maroon;
+    color: white;
+    border: none;
+    width: 450px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 20px;
+    margin-top: 20px;
+
+
+}
+button:hover{
+    background-color: transparent;
+    color: maroon;
+    border:2px solid maroon;
+    cursor: pointer;
+
+}
+.text{
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    counter-reset: grey;
+    margin-bottom: 50px;
+
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    color: grey;
+}
+
+
+
+ 
